@@ -45,7 +45,7 @@
 | M13 | Aucune licence | **fait** : `LICENSE.md` « tous droits réservés » ; **à valider par Anthony** (ou CC BY 4.0 pour textes et visuels). |
 | M14 | Rien sur consentement / RGPD | **fait** en partie : section « Data » factuelle (ce qui part chez Groq/Anthropic, ce qui reste sur le serveur). Consentement et durée de conservation : **à valider par Anthony** (je ne connais pas la pratique réelle). |
 | M15 | Ni CI ni vérification | **fait** (tests + workflow vert). |
-| M16 | Commits non rattachés au compte GitHub | **à valider par Anthony** : ajouter `anthony@ingevision.cloud` dans GitHub → Settings → Emails. |
+| M16 | Commits non rattachés au compte GitHub | **à valider par Anthony** : ajouter l'e-mail utilisé dans les commits dans GitHub → Settings → Emails. |
 | M17 | Chiffres d'usage non prouvés (« more than a hundred », « used for real meetings ») | **fait** : « 107 labels for six people » (chiffre de la figure) ; « live cost tracking » retiré. Nombre de réunions/heures : **non fait** (pas de source dans le dépôt). |
 | M18 | « fixed by measurement » excessif | **fait** (« improved », limites listées). |
 
