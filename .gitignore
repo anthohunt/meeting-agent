@@ -1,1 +1,3 @@
-# no source here — showcase repository
+.claude/
+.DS_Store
+__pycache__/
